@@ -1,4 +1,7 @@
-import { createForm, createButtons, createList } from './components.js';
+import { createForm } from './components/formulario_component.js';
+import { createButtons } from './components/botoes_component.js';
+import { createList } from './components/lista_component.js';
+
 import { shoppingList } from './data.js';
 
 // Função para renderizar a lista
